@@ -3,16 +3,16 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:388bfd&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Face%20the%20Fear%2C%20Build%20the%20Future&descAlignY=62&descSize=18"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:388bfd&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Python%20Engineer&descAlignY=62&descSize=18"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Face%20the%20Fear%2C%20Build%20the%20Future&descAlignY=62&descSize=18"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Python%20Engineer&descAlignY=62&descSize=18"
   />
   <img
     width="100%"
     alt="ZRedTea banner"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Face%20the%20Fear%2C%20Build%20the%20Future&descAlignY=62&descSize=18"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Python%20Engineer&descAlignY=62&descSize=18"
   />
 </picture>
 
@@ -21,15 +21,15 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4493F8&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+build+the+future.;Python+%C2%B7+Java+%C2%B7+JavaScript+%C2%B7+Gemini;Final-year+Student+at+Sias+University"
+    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4493F8&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+Build+the+future;Final-year+at+SIAS+University;Python+%7C+Java+%7C+Vue.JS;Gemini+4+Neon+Seiko"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+build+the+future.;Python+%C2%B7+Java+%C2%B7+JavaScript+%C2%B7+Gemini;Final-year+Student+at+Sias+University"
+    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+Build+the+future;Final-year+at+SIAS+University;Python+%7C+Java+%7C+Vue.JS;Gemini+4+Neon+Seiko"
   />
   <img
     alt="Typing SVG"
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+build+the+future.;Python+%C2%B7+Java+%C2%B7+JavaScript+%C2%B7+Gemini;Final-year+Student+at+Sias+University"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+Build+the+future;Final-year+at+SIAS+University;Python+%7C+Java+%7C+Vue.JS;Gemini+4+Neon+Seiko"
   />
 </picture>
 
@@ -43,8 +43,6 @@
 ---
 
 ## About Me
-
-> *Face the fear, build the future.*
 
 I'm a final-year student at **Sias University**. I like building handy little projects with **Python**, **Java**, and **JavaScript**, usually alongside **Gemini**.
 
