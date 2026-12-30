@@ -50,36 +50,7 @@
 
 <div align="center">
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-stats-extended.vercel.app/api?username=ZRedTea&show_icons=true&theme=dark_github&hide_border=true&locale=cn"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://github-stats-extended.vercel.app/api?username=ZRedTea&show_icons=true&theme=light_github&hide_border=true&locale=cn"
-  />
-  <img
-    alt="ZRedTea 的 GitHub 统计"
-    height="195"
-    src="https://github-stats-extended.vercel.app/api?username=ZRedTea&show_icons=true&theme=light_github&hide_border=true&locale=cn"
-  />
-</picture>
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=ZRedTea&layout=donut&theme=dark_github&hide_border=true&locale=cn"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=ZRedTea&layout=donut&theme=light_github&hide_border=true&locale=cn"
-  />
-  <img
-    alt="常用语言"
-    height="195"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ZRedTea&layout=donut&theme=light_github&hide_border=true&locale=cn"
-  />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=ZRedTea&show_icons=true&theme=dark_github&locale=cn" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=ZRedTea&show_icons=true&theme=light_github&locale=cn" /><img alt="ZRedTea 的 GitHub 统计" height="195" src="https://github-stats-extended.vercel.app/api?username=ZRedTea&show_icons=true&theme=light_github&locale=cn" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=ZRedTea&layout=donut&theme=dark_github&locale=cn" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=ZRedTea&layout=donut&theme=light_github&locale=cn" /><img alt="常用语言" height="195" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ZRedTea&layout=donut&theme=light_github&locale=cn" /></picture>
 
 </div>
 
@@ -88,71 +59,9 @@
 
 <div align="center">
 
-<a href="https://github.com/ZRedTea/TeaPicK">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=dark_github&hide_border=true"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=light_github&hide_border=true"
-    />
-    <img
-      alt="TeaPicK"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=light_github&hide_border=true"
-    />
-  </picture>
-</a>
-<a href="https://github.com/ZRedTea/TeaMer">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaMer&theme=dark_github&hide_border=true"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaMer&theme=light_github&hide_border=true"
-    />
-    <img
-      alt="TeaMer"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaMer&theme=light_github&hide_border=true"
-    />
-  </picture>
-</a>
+<a href="https://github.com/ZRedTea/TeaPicK"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=dark_github" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=light_github" /><img alt="TeaPicK" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=light_github" /></picture></a>&nbsp;<a href="https://github.com/ZRedTea/TeaMer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaMer&theme=dark_github" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaMer&theme=light_github" /><img alt="TeaMer" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaMer&theme=light_github" /></picture></a>
 <br/>
-<a href="https://github.com/ZRedTea/TeaWIKI">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaWIKI&theme=dark_github&hide_border=true"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaWIKI&theme=light_github&hide_border=true"
-    />
-    <img
-      alt="TeaWIKI"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaWIKI&theme=light_github&hide_border=true"
-    />
-  </picture>
-</a>
-<a href="https://github.com/ZRedTea/PinWebsite">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=PinWebsite&theme=dark_github&hide_border=true"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=PinWebsite&theme=light_github&hide_border=true"
-    />
-    <img
-      alt="PinWebsite"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=PinWebsite&theme=light_github&hide_border=true"
-    />
-  </picture>
-</a>
+<a href="https://github.com/ZRedTea/TeaWIKI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaWIKI&theme=dark_github" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaWIKI&theme=light_github" /><img alt="TeaWIKI" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaWIKI&theme=light_github" /></picture></a>&nbsp;<a href="https://github.com/ZRedTea/PinWebsite"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=PinWebsite&theme=dark_github" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=PinWebsite&theme=light_github" /><img alt="PinWebsite" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=PinWebsite&theme=light_github" /></picture></a>
 
 </div>
 
