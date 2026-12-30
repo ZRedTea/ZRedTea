@@ -21,15 +21,15 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4493F8&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+Build+the+future;Final-year+at+SIAS+University;Python+%7C+Java+%7C+Vue.JS;Gemini+4+Neon+Seiko"
+    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4493F8&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+Build+the+future;Final-year+at+SIAS+University;Python+%7C+Java+%7C+Vue.JS;Gemini+4+Neon+Saikou"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+Build+the+future;Final-year+at+SIAS+University;Python+%7C+Java+%7C+Vue.JS;Gemini+4+Neon+Seiko"
+    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+Build+the+future;Final-year+at+SIAS+University;Python+%7C+Java+%7C+Vue.JS;Gemini+4+Neon+Saikou"
   />
   <img
     alt="Typing SVG"
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+Build+the+future;Final-year+at+SIAS+University;Python+%7C+Java+%7C+Vue.JS;Gemini+4+Neon+Seiko"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+Build+the+future;Final-year+at+SIAS+University;Python+%7C+Java+%7C+Vue.JS;Gemini+4+Neon+Saikou"
   />
 </picture>
 
