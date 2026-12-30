@@ -3,16 +3,16 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:388bfd&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20%26%20Plugins&descAlignY=62&descSize=17"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:388bfd&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20%26%20Plugins&descAlignY=62&descSize=17"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969da,100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20%26%20Plugins&descAlignY=62&descSize=17"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20%26%20Plugins&descAlignY=62&descSize=17"
   />
   <img
     width="100%"
     alt="ZRedTea banner"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da,100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20%26%20Plugins&descAlignY=62&descSize=17"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20%26%20Plugins&descAlignY=62&descSize=17"
   />
 </picture>
 
@@ -42,18 +42,12 @@
 
 ## 关于我
 
-```python
-class ZRedTea:
-    def __init__(self):
-        self.name = "红茶RedTea"
-        self.school = "郑州西亚斯学院（大四）"
-        self.studio = "NekyoStudio"
-        self.focus = ["小工具", "插件开发", "自动化脚本"]
-        self.stack = ["Python", "Java", "JavaScript", "C++"]
-        self.learning = ["Node.js", "Vue.js"]
-        self.os = ["Windows", "Linux Mint"]
-        self.ai_partner = "Gemini"
-```
+目前是**郑州西亚斯学院**大四学生，也是 **NekyoStudio** 的成员。平时喜欢折腾小工具、插件和自动化脚本，主要使用 **Python**、**Java** 和 **JavaScript**，日常也常用 **Gemini** 辅助开发。
+
+- 专注方向：小工具、插件开发与日常自动化
+- 正在学习：**Node.js** 和 **Vue.js**
+- 常用系统：**Windows** 与 **Linux Mint**
+- 对哪个项目感兴趣欢迎 Fork 或提 Issue 一起交流
 
 ---
 
@@ -64,15 +58,15 @@ class ZRedTea:
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://skillicons.dev/icons?i=py,java,js,cpp,nodejs,vue,git,linux,windows,powershell&theme=dark"
+    srcset="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Ccpp%2Cnodejs%2Cvue%2Cgit%2Clinux%2Cwindows%2Cpowershell&theme=dark"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://skillicons.dev/icons?i=py,java,js,cpp,nodejs,vue,git,linux,windows,powershell&theme=light"
+    srcset="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Ccpp%2Cnodejs%2Cvue%2Cgit%2Clinux%2Cwindows%2Cpowershell&theme=light"
   />
   <img
     alt="技术栈"
-    src="https://skillicons.dev/icons?i=py,java,js,cpp,nodejs,vue,git,linux,windows,powershell&theme=light"
+    src="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Ccpp%2Cnodejs%2Cvue%2Cgit%2Clinux%2Cwindows%2Cpowershell&theme=light"
   />
 </picture>
 
@@ -84,7 +78,7 @@ class ZRedTea:
 
 <div align="center">
 
-<a href="https://github.com/ZRedTea/TeaPicK"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=dark_github" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=light_github" /><img alt="TeaPicK" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=light_github" /></picture></a>&nbsp;<a href="https://github.com/ZRedTea/agy-subagent-capsule"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=agy-subagent-capsule&theme=dark_github" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=agy-subagent-capsule&theme=light_github" /><img alt="agy-subagent-capsule" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=agy-subagent-capsule&theme=light_github" /></picture></a>
+<a href="https://github.com/ZRedTea/TeaPicK"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=dark_github&description_lines_count=2" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=light_github&description_lines_count=2" /><img alt="TeaPicK" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=light_github&description_lines_count=2" /></picture></a>&nbsp;<a href="https://github.com/ZRedTea/agy-subagent-capsule"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=agy-subagent-capsule&theme=dark_github&description_lines_count=2" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=agy-subagent-capsule&theme=light_github&description_lines_count=2" /><img alt="agy-subagent-capsule" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=agy-subagent-capsule&theme=light_github&description_lines_count=2" /></picture></a>
 
 </div>
 
@@ -157,15 +151,15 @@ class ZRedTea:
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:388bfd&height=100&section=footer"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:388bfd&height=100&section=footer"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969da,100:2da44e&height=100&section=footer"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=100&section=footer"
   />
   <img
     width="100%"
     alt="footer"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da,100:2da44e&height=100&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=100&section=footer"
   />
 </picture>
