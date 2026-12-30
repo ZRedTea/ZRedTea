@@ -1,29 +1,91 @@
+<div align="center">
 
-<div align="center" id="topic">
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:388bfd&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Python%20Engineer&descAlignY=62&descSize=18"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Python%20Engineer&descAlignY=62&descSize=18"
+  />
+  <img
+    width="100%"
+    alt="ZRedTea banner"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Python%20Engineer&descAlignY=62&descSize=18"
+  />
+</picture>
 
-# 👋Hello there
-### Welcome to 🍵ZRedTea's Profile
-### **Other Language: [English](README.md), [中文](README_zh.md).**
+<br/>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4493F8&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+Build+the+future;Final-year+at+SIAS+University;Python+%7C+Java+%7C+Vue.JS;Gemini+4+Neon+Saikou"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+Build+the+future;Final-year+at+SIAS+University;Python+%7C+Java+%7C+Vue.JS;Gemini+4+Neon+Saikou"
+  />
+  <img
+    alt="Typing SVG"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+Build+the+future;Final-year+at+SIAS+University;Python+%7C+Java+%7C+Vue.JS;Gemini+4+Neon+Saikou"
+  />
+</picture>
+
+<p>
+  <strong>Language:</strong>
+  <a href="README.md">English</a> · <a href="README_zh.md">中文</a>
+</p>
+
 </div>
 
 ---
 
-## 🖋️ Introduce
+## About Me
 
-Now I'm a Student learning in SIAS University. So my code maybe a little stupid, please forgive me.
+I'm a final-year student at **Sias University**. I like building handy little projects with **Python**, **Java**, and **JavaScript**, usually alongside **Gemini**.
 
-You can find many projects in my GitHub repositories, but to be honest, they are not very well-developed. If you're interested, feel free to fork them and improve upon them.
-
----
-## 📖 About me
-
-- 🔭 I’m currently working on **Python, Java**
-- 🌱 I’m currently learning **NodeJS, VueJS**
-- 👯 I’m looking to collaborate on **Projects interested to me**
-- 💿 I'm currently using **Windows, LinuxMint**
+- Learning **Node.js** and **Vue.js**
+- Using **Windows** and **Linux Mint**
+- Feel free to fork or open an issue if any project catches your eye
 
 ---
-## 📚 Contributions Graph
+
+## Tech Stack
+
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Ccpp%2Cnodejs%2Cvue%2Cgit%2Clinux%2Cwindows%2Cpowershell&theme=dark"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Ccpp%2Cnodejs%2Cvue%2Cgit%2Clinux%2Cwindows%2Cpowershell&theme=light"
+  />
+  <img
+    alt="Tech Stack"
+    src="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Ccpp%2Cnodejs%2Cvue%2Cgit%2Clinux%2Cwindows%2Cpowershell&theme=light"
+  />
+</picture>
+
+</div>
+
+---
+
+## Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/ZRedTea/TeaPicK"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=dark_github&description_lines_count=2" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=light_github&description_lines_count=2" /><img alt="TeaPicK" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=light_github&description_lines_count=2" /></picture></a>&nbsp;<a href="https://github.com/ZRedTea/agy-subagent-capsule"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=agy-subagent-capsule&theme=dark_github&description_lines_count=2" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=agy-subagent-capsule&theme=light_github&description_lines_count=2" /><img alt="agy-subagent-capsule" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=agy-subagent-capsule&theme=light_github&description_lines_count=2" /></picture></a>
+
+</div>
+
+---
+
+## Contributions
 
 <div align="center">
 
@@ -45,7 +107,8 @@ You can find many projects in my GitHub repositories, but to be honest, they are
 </div>
 
 ---
-## 📶 GitHub Stats
+
+## GitHub Stats
 
 <div align="center">
 
@@ -53,21 +116,51 @@ You can find many projects in my GitHub repositories, but to be honest, they are
 
 </div>
 
+<br/>
+
+<details>
+  <summary>More Stats (Streak)</summary>
+  <br/>
+  <div align="center">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://streak-stats.demolab.com/?user=ZRedTea&theme=github-dark-blue&hide_border=false"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://streak-stats.demolab.com/?user=ZRedTea&theme=default&hide_border=false"
+      />
+      <img
+        alt="GitHub Streak"
+        src="https://streak-stats.demolab.com/?user=ZRedTea&theme=default&hide_border=false"
+      />
+    </picture>
+  </div>
+</details>
+
 ---
-## ⌨️ Developing Projects
+
+## Contact
 
 <div align="center">
 
-<a href="https://github.com/ZRedTea/TeaPicK"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=dark_github" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=light_github" /><img alt="TeaPicK" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaPicK&theme=light_github" /></picture></a>&nbsp;<a href="https://github.com/ZRedTea/TeaMer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaMer&theme=dark_github" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaMer&theme=light_github" /><img alt="TeaMer" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaMer&theme=light_github" /></picture></a>
-<br/>
-<a href="https://github.com/ZRedTea/TeaWIKI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaWIKI&theme=dark_github" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaWIKI&theme=light_github" /><img alt="TeaWIKI" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=TeaWIKI&theme=light_github" /></picture></a>&nbsp;<a href="https://github.com/ZRedTea/PinWebsite"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=PinWebsite&theme=dark_github" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=PinWebsite&theme=light_github" /><img alt="PinWebsite" src="https://github-stats-extended.vercel.app/api/pin/?username=ZRedTea&repo=PinWebsite&theme=light_github" /></picture></a>
+<a href="mailto:ZRedTea@outlook.com"><img alt="Email" src="https://img.shields.io/badge/Email-ZRedTea%40outlook.com-0969da?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;&nbsp;<a href="https://qm.qq.com/cgi-bin/qm/qr?k=GaRP8IC5A3un0ZcdtDWssgras_tg4RYI"><img alt="QQ" src="https://img.shields.io/badge/QQ-2655548416-12B7F5?style=for-the-badge&logo=qq&logoColor=white" /></a>
 
 </div>
 
----
-## 📞 Contact me
-
-
-[![Email](https://img.shields.io/badge/Email-ZRedTea@Outlook.com-F0FFFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ZRedTea@outlook.com)
-
-[![QQ](https://img.shields.io/badge/qq-2655548416-FFFAFA?style=for-the-badge&logo=qq&logoColor=white)](https://qm.qq.com/cgi-bin/qm/qr?k=GaRP8IC5A3un0ZcdtDWssgras_tg4RYI)
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:388bfd&height=100&section=footer"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=100&section=footer"
+  />
+  <img
+    width="100%"
+    alt="footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=100&section=footer"
+  />
+</picture>
