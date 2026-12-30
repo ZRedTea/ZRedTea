@@ -3,16 +3,16 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:388bfd&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20and%20Plugins&descAlignY=62&descSize=17"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:388bfd&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Face%20the%20Fear%2C%20Build%20the%20Future&descAlignY=62&descSize=18"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20and%20Plugins&descAlignY=62&descSize=17"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Face%20the%20Fear%2C%20Build%20the%20Future&descAlignY=62&descSize=18"
   />
   <img
     width="100%"
     alt="ZRedTea banner"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20and%20Plugins&descAlignY=62&descSize=17"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Face%20the%20Fear%2C%20Build%20the%20Future&descAlignY=62&descSize=18"
   />
 </picture>
 
@@ -21,15 +21,15 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4493F8&center=true&vCenter=true&width=520&lines=Building+small+tools+%26+plugins.;Python+%C2%B7+Java+%C2%B7+JavaScript+%C2%B7+Gemini;NekyoStudio+%C2%B7+Sias+University"
+    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4493F8&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+build+the+future.;Python+%C2%B7+Java+%C2%B7+JavaScript+%C2%B7+Gemini;Final-year+Student+at+Sias+University"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Building+small+tools+%26+plugins.;Python+%C2%B7+Java+%C2%B7+JavaScript+%C2%B7+Gemini;NekyoStudio+%C2%B7+Sias+University"
+    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+build+the+future.;Python+%C2%B7+Java+%C2%B7+JavaScript+%C2%B7+Gemini;Final-year+Student+at+Sias+University"
   />
   <img
     alt="Typing SVG"
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Building+small+tools+%26+plugins.;Python+%C2%B7+Java+%C2%B7+JavaScript+%C2%B7+Gemini;NekyoStudio+%C2%B7+Sias+University"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=520&lines=Face+the+fear%2C+build+the+future.;Python+%C2%B7+Java+%C2%B7+JavaScript+%C2%B7+Gemini;Final-year+Student+at+Sias+University"
   />
 </picture>
 
@@ -44,9 +44,10 @@
 
 ## About Me
 
-I'm a final-year student at **Sias University** and a member of **NekyoStudio**. I enjoy building small tools, plugins, and automation scripts — mostly with **Python**, **Java**, and **JavaScript**, usually alongside **Gemini**.
+> *Face the fear, build the future.*
 
-- Working on small tools, plugins, and daily automation
+I'm a final-year student at **Sias University**. I like building handy little projects with **Python**, **Java**, and **JavaScript**, usually alongside **Gemini**.
+
 - Learning **Node.js** and **Vue.js**
 - Using **Windows** and **Linux Mint**
 - Feel free to fork or open an issue if any project catches your eye
