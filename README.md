@@ -3,18 +3,20 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:388bfd&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20%26%20Plugins&descAlignY=62&descSize=17"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:388bfd&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20and%20Plugins&descAlignY=62&descSize=17"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20%26%20Plugins&descAlignY=62&descSize=17"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20and%20Plugins&descAlignY=62&descSize=17"
   />
   <img
     width="100%"
     alt="ZRedTea banner"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20%26%20Plugins&descAlignY=62&descSize=17"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da%2C100:2da44e&height=180&section=header&text=ZRedTea&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sias%20University%20%7C%20NekyoStudio%20%7C%20Tools%20and%20Plugins&descAlignY=62&descSize=17"
   />
 </picture>
+
+<br/>
 
 <picture>
   <source
